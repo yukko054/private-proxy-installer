@@ -1,4 +1,0 @@
-#!/usr/bin/env bash
-
-repo_dir=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd -P) || exit 1
-exec bash "$repo_dir/install-private-proxy.sh" "$@"
